@@ -30,3 +30,19 @@ past:
     role: Masters student
     bio: Impacts of climate change on innovation.
     now: now a PhD student
+
+# ---------------------------------------------------------------
+# Key institutional collaborations, listed on the People page.
+# url is optional: leave it out to show the name without a link.
+# ---------------------------------------------------------------
+collaborations:
+  - name: Potsdam Institute for Climate Impact Research
+    url: https://www.pik-potsdam.de/
+  - name: European Central Bank
+    url: https://www.ecb.europa.eu/
+  - name: Centre for Biodiversity and Conservation Science
+    note: University of Queensland
+    url: https://cbcs.centre.uq.edu.au/
+  - name: Climate Risk Lab
+    note: University of Cape Town
+    url: https://www.climaterisklab.com/

@@ -27,6 +27,13 @@
   themes:
   - economic-impacts
 
+- title: The opportunity–readiness paradox constrains timber-based climate solutions
+  authors: Li, C., Seydewitz, T., Foong, A., Jiang, S., Svintsov, S., Tauqeer, R., Karpov, A., Kotz, M., Misselwitz, P., Reck, B.K., Kropp, J.K., Holsten, A., Schellnhuber, H.J.
+  journal: Nature Cities
+  year: 2026
+  date: 2026-11-30
+  doi: 10.1038/s44284-026-00542-9
+
 - title: 'Attribution of climate extremes with global temperature regressions: accounting for uncertainty from internal variability'
   authors: Kotz, M., Donat, M.G.
   journal: Journal of Climate
@@ -121,6 +128,16 @@
   url: https://www.sciencedirect.com/science/article/pii/S253006442400066X
   themes:
   - nature-impacts
+
+- title: Observed carbon decoupling of subnational production insufficient for net-zero goal by 2050
+  authors: Zioga, M., Kotz, M., Levermann, A.
+  journal: Proceedings of the National Academy of Sciences
+  year: 2024
+  date: 2024-10
+  details: 121(45), e2411419121
+  doi: 10.1073/pnas.2411419121
+  themes:
+  - economic-impacts
 
 - title: Climate change to exacerbate the burden of water collection on women’s welfare globally
   authors: Carr, R., Kotz, M., Pichler, P.P., Weisz, H., Belmin, C., Wenz, L.

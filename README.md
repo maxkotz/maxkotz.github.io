@@ -14,7 +14,7 @@ All text lives in `content/`. Edit and rebuild:
 | `content/themes.yaml` | The three research pages (text, banner, collaborators) |
 | `content/publications.yaml` | Publications; tag each with theme slugs to list it on that research page |
 | `content/media.yaml` | "Featured in" banner and individual media/outreach items |
-| `content/people.yaml` | Current team and past students |
+| `content/people.yaml` | Current team, past students and key institutional collaborations |
 
 Images go in `static/img/` (`banners/`, `people/`, `logos/`) and are
 referenced by path from the YAML, e.g. `img/people/chaohui-li.jpg`.

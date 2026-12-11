@@ -34,4 +34,16 @@
   </div>
 </section>
 {% endif %}
+{% if people.collaborations %}
+<section class="section">
+  <div class="container">
+    <h2>Key institutional collaborations</h2>
+    <ul class="collabs">
+      {% for c in people.collaborations %}
+      <li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %}{% if c.note %}<span class="role">{{ c.note }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
 {% endblock %}
