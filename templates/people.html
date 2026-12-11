@@ -3,13 +3,26 @@
 {% block content %}
 <section class="page-head">
   <div class="container">
-    <p class="eyebrow">Team</p>
+    <p class="eyebrow">Team &amp; collaborators</p>
     <h1>People</h1>
-    <p>I am lucky to work with a group of talented early-career researchers.</p>
   </div>
 </section>
+{% if people.collaborations %}
 <section class="section tight">
   <div class="container">
+    <h2>Key collaborators</h2>
+    <ul class="inst-collabs">
+      {% for c in people.collaborations %}
+      <li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %}{% if c.note %}<span class="role">{{ c.note }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+<section class="section tight">
+  <div class="container">
+    <h2>Team</h2>
+    <p class="section-lead">I am lucky to work with a group of talented early-career researchers.</p>
     <div class="people">
       {% for p in people.current %}
       <article class="person">
@@ -29,18 +42,6 @@
     <ul class="alumni">
       {% for p in people.past %}
       <li><strong>{{ p.name }}</strong> <span class="role">{{ p.role }}</span><p>{{ p.bio }}{% if p.now %} <span class="now">({{ p.now }})</span>{% endif %}</p></li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-{% endif %}
-{% if people.collaborations %}
-<section class="section">
-  <div class="container">
-    <h2>Key institutional collaborations</h2>
-    <ul class="collabs">
-      {% for c in people.collaborations %}
-      <li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %}{% if c.note %}<span class="role">{{ c.note }}</span>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>

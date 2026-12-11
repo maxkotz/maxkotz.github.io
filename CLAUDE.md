@@ -45,4 +45,7 @@ To check a page visually, take a headless screenshot:
 - When adding a new YAML field, add a comment explaining it in the file's header,
   matching the existing style.
 - Rebuild and check the output after template or CSS changes.
+- Before adding a CSS class, grep `templates/` and `style.css` to make sure the name
+  isn't already used. For example, `.collabs` is the "Key collaborators" chips on
+  theme pages, and `.inst-collabs` is the cards on the People page.
 - Don't commit or push unless asked, because pushing to `main` deploys.
