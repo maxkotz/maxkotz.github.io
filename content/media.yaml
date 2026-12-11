@@ -71,6 +71,24 @@ items:
     url: "https://www.theguardian.com/world/2025/aug/26/tuesday-briefing-how-climateflation-is-pushing-food-prices-ever-higher-and-changing-how-we-eat"
     type: article
     themes: [economic-impacts]
+  - date: 2025-08-20
+    outlet: The Guardian
+    title: "Monkeys falling from trees and baking barnacles: how heat is driving animals to extinction"
+    url: "https://www.theguardian.com/environment/2025/aug/20/monkeys-falling-trees-baking-barnacles-heat-driving-animals-extinction-climate"
+    type: article
+    themes: [nature-impacts]
+  - date: 2025-08-13
+    outlet: CNN
+    title: "Extreme heat is threatening tropical birds, even in untouched forests, scientists warn"
+    url: "https://us.cnn.com/2025/08/13/climate/extreme-heat-tropical-birds-climate-intl-hnk"
+    type: article
+    themes: [nature-impacts]
+  - date: 2025-08-11
+    outlet: New Scientist
+    title: "Extreme heat is driving dramatic declines in tropical birds"
+    url: "https://www.newscientist.com/article/2491790-extreme-heat-is-driving-dramatic-declines-in-tropical-birds/"
+    type: article
+    themes: [nature-impacts]
   - date: 2025-07-21
     outlet: CNN
     title: "El clima extremo causado por el cambio climático eleva los precios de los alimentos en todo el mundo, según un estudio"
