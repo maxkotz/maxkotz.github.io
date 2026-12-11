@@ -1,0 +1,58 @@
+{% from "_macros.html" import icon %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ site.name }}{% endblock %}</title>
+  <meta name="description" content="{% block description %}{{ site.name }}: {{ site.tagline }}{% endblock %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+</head>
+<body class="page-{{ page|replace('.html','') }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">{{ site.name }}</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="nav-menu">
+      <ul>
+        <li><a href="index.html"{% if page == 'index.html' %} aria-current="page"{% endif %}>Home</a></li>
+        {% set in_research = themes|selectattr('slug','in',[page|replace('.html','')])|list %}
+        <li class="has-sub">
+          <button class="sub-toggle{% if in_research %} current{% endif %}" aria-expanded="false">Research <span class="caret"></span></button>
+          <ul class="sub">
+            {% for t in themes %}<li><a href="{{ t.slug }}.html"{% if page == t.slug ~ '.html' %} aria-current="page"{% endif %}>{{ t.title }}</a></li>{% endfor %}
+          </ul>
+        </li>
+        <li><a href="publications.html"{% if page == 'publications.html' %} aria-current="page"{% endif %}>Publications</a></li>
+        <li><a href="media.html"{% if page == 'media.html' %} aria-current="page"{% endif %}>Media</a></li>
+        <li><a href="people.html"{% if page == 'people.html' %} aria-current="page"{% endif %}>People</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="footer">
+  <div class="stripes" aria-hidden="true"></div>
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-name">{{ site.name }}</div>
+      <div class="footer-pos">{{ site.position }}<br>{{ site.institution }}</div>
+    </div>
+    <ul class="footer-links">
+      {% for l in site.links %}<li><a href="{{ l.url }}">{{ icon(l.icon) }}<span>{{ l.label }}</span></a></li>{% endfor %}
+    </ul>
+  </div>
+  <div class="container footer-copy">© {{ year }} {{ site.name }}</div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

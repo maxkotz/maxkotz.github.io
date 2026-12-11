@@ -1,0 +1,122 @@
+# ---------------------------------------------------------------
+# Media & outreach
+# ---------------------------------------------------------------
+
+# "Featured in" banner. Each outlet is shown as a greyscale logo if
+# 'logo' is given (SVG or PNG under static/img/logos/), otherwise as a
+# typeset wordmark. 'url' is optional (e.g. link to the best article).
+featured_in:
+  - {name: Financial Times, url: "https://www.ft.com/content/66b06e7d-7fa5-4b53-a4c2-55477af59649"}
+  - {name: The Wall Street Journal, url: "https://www.wsj.com/articles/extreme-weather-is-driving-global-food-price-spikes-report-says-d0988a0c"}
+  - {name: Bloomberg, url: "https://www.bloomberg.com/news/articles/2026-04-24/climate-change-is-already-making-the-affordability-crisis-worse"}
+  - {name: BBC, url: "https://www.youtube.com/watch?v=IpM8_M6ktsg"}
+  - {name: The Guardian, url: "https://www.theguardian.com/world/2025/aug/26/tuesday-briefing-how-climateflation-is-pushing-food-prices-ever-higher-and-changing-how-we-eat"}
+  - {name: Der Spiegel, url: "https://www.spiegel.de/wissenschaft/natur/lebensmittelpreise-duerre-und-starkregen-verteuern-weltweit-wichtige-nahrungsmittel-a-8609fe19-fb90-4ddf-aea3-bc0bcb317293"}
+  - {name: Die Zeit, url: "https://www.zeit.de/wissen/umwelt/2025-05/lebensmittel-klimawandel-preis-entwicklung-kaffee-schokolade"}
+  - {name: Le Monde, url: "https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html"}
+  - {name: El País}
+  - {name: ABC}
+  - {name: CNN, url: "https://cnnespanol.cnn.com/2025/07/21/economia/clima-extremo-sube-precios-alimentos-trax"}
+  - {name: European Central Bank, url: "https://www.ecb.europa.eu/press/blog/date/2023/html/ecb.blog231218~6291e67d1e.en.html"}
+  - {name: UBS, url: "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/european-conference-highlights.html#c29d60f85d"}
+
+# Individual media appearances / outreach, sorted newest first.
+# Fields:
+#   date      YYYY-MM-DD, YYYY-MM or YYYY
+#   outlet, title, url
+#   type      article, interview, podcast, tv, radio, blog, talk
+#   themes    list of theme slugs (shows the item on that research page)
+#   language  optional, e.g. de, fr, es (shown as a small label)
+#   video     optional; puts the item in the "Videos" section of the Media page:
+#               youtube: <video id>       -> playable embed (loads on click)
+#               link: <url>               -> card linking to the video elsewhere
+#                                            (for hosts that block embedding)
+#               poster: <image>           -> optional still for a 'link' card
+items:
+  - date: 2026-12-04
+    outlet: Le Monde
+    title: "Europe's hottest summer on record estimated to cost nearly €112 billion, with France hardest hit"
+    url: "https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html"
+    type: article
+    themes: [economic-impacts]
+  - date: 2026-12-04
+    outlet: La Vanguardia
+    title: "España, el cuarto país de la UE con más pérdidas económicas por el clima extremo este año"
+    url: "https://www.lavanguardia.com/natural/cambio-climatico/20261204/11700126/costo-bolsillo-europeos-verano-olas-calor-sequias-e-inundaciones.html"
+    type: article
+    language: es
+    themes: [economic-impacts]
+  - date: 2026-04-24
+    outlet: Bloomberg
+    title: "Climate Change Is Already Showing Up in the Cost of Living"
+    url: "https://www.bloomberg.com/news/articles/2026-04-24/climate-change-is-already-making-the-affordability-crisis-worse"
+    type: article
+    themes: [economic-impacts]
+  - date: 2026
+    outlet: UBS European Conference 2026
+    title: "The rising cost of climate change: how will climate change affect food prices?"
+    url: "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/european-conference-highlights.html#c29d60f85d"
+    type: talk
+    # UBS restricts this video to its own site, so it can't be embedded; the card links out.
+    video:
+      link: "https://www.ubs.com/global/en/investment-bank/insights-and-data/articles/european-conference-highlights.html#c29d60f85d"
+      label: Watch on ubs.com
+      # Optional still shown on the card: an image under static/ (e.g.
+      # img/videos/ubs-climate.jpg) or a full URL. Falls back to the plain card.
+      poster: ""
+    themes: [economic-impacts]
+  - date: 2025-08-26
+    outlet: The Guardian
+    title: "Tuesday briefing: How ‘climateflation’ is pushing food prices ever higher – and changing how we eat"
+    url: "https://www.theguardian.com/world/2025/aug/26/tuesday-briefing-how-climateflation-is-pushing-food-prices-ever-higher-and-changing-how-we-eat"
+    type: article
+    themes: [economic-impacts]
+  - date: 2025-07-21
+    outlet: CNN
+    title: "El clima extremo causado por el cambio climático eleva los precios de los alimentos en todo el mundo, según un estudio"
+    url: "https://cnnespanol.cnn.com/2025/07/21/economia/clima-extremo-sube-precios-alimentos-trax"
+    type: article
+    language: es
+    themes: [economic-impacts]
+  - date: 2025-07-21
+    outlet: Der Spiegel
+    title: "Wetterextreme lassen Lebensmittelpreise weltweit explodieren"
+    url: "https://www.spiegel.de/wissenschaft/natur/lebensmittelpreise-duerre-und-starkregen-verteuern-weltweit-wichtige-nahrungsmittel-a-8609fe19-fb90-4ddf-aea3-bc0bcb317293"
+    type: article
+    language: de
+    themes: [economic-impacts]
+  - date: 2025-07
+    outlet: The Wall Street Journal
+    title: "Extreme Weather Is Driving Global Food Price Spikes, Report Says"
+    url: "https://www.wsj.com/articles/extreme-weather-is-driving-global-food-price-spikes-report-says-d0988a0c"
+    type: article
+    themes: [economic-impacts]
+  - date: 2025-07
+    outlet: Financial Times
+    title: "Extreme weather drives food price surges across the globe"
+    url: "https://www.ft.com/content/66b06e7d-7fa5-4b53-a4c2-55477af59649"
+    type: article
+    themes: [economic-impacts]
+  - date: 2025-05
+    outlet: Die Zeit
+    title: "Zu teuer? Beschweren Sie sich doch beim Klimawandel"
+    url: "https://www.zeit.de/wissen/umwelt/2025-05/lebensmittel-klimawandel-preis-entwicklung-kaffee-schokolade"
+    type: article
+    language: de
+    themes: [economic-impacts]
+  - date: 2024-07-03
+    outlet: Lindau Nobel Laureate Meetings
+    title: "Live from Lindau: Climate Impact Research with Maximilian Kotz"
+    url: "https://www.youtube.com/watch?v=087Rb8zYAxg"
+    type: interview
+    video:
+      youtube: 087Rb8zYAxg
+    themes: []
+  - date: 2023-07-19
+    outlet: BBC Newsnight
+    title: "Will Europe’s heatwave fuel inflation?"
+    url: "https://www.youtube.com/watch?v=IpM8_M6ktsg"
+    type: tv
+    video:
+      youtube: IpM8_M6ktsg
+    themes: [economic-impacts]

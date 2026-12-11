@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import media_item, featured_banner, video_card %}
+{% block title %}Media · {{ site.name }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div class="container narrow">
+    <p class="eyebrow">Outreach</p>
+    <h1>Media &amp; outreach</h1>
+    <p>Coverage of my research in the press, along with interviews, podcasts and other outreach.</p>
+  </div>
+</section>
+{{ featured_banner() }}
+{% set videos = items|selectattr('video')|list %}
+{% if videos %}
+<section class="section videos-section">
+  <div class="container">
+    <h2>Videos</h2>
+    <div class="videos">{% for m in videos %}{{ video_card(m) }}{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+<section class="section{% if videos %} alt{% endif %}">
+  <div class="container narrow">
+    <h2>Coverage</h2>
+    {% if items %}<ul class="media-list">{% for m in items %}{{ media_item(m) }}{% endfor %}</ul>
+    {% else %}<p class="empty">Coming soon.</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

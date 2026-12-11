@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, pub_item, media_item, featured_banner %}
+{% block content %}
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow light">Earth system science · Climate impacts</p>
+      <h1>{{ site.name }}</h1>
+      <p class="hero-lead">{{ site.hero_lead }}</p>
+      <p class="hero-pos">{{ site.position }}, <a href="{{ site.institution_url }}">{{ site.institution }}</a></p>
+      <div class="hero-links">
+        {% for l in site.links %}<a class="btn{% if loop.first %} btn-primary{% endif %}" href="{{ l.url }}">{{ icon(l.icon) }}<span>{{ l.label }}</span></a>{% endfor %}
+      </div>
+    </div>
+    <div class="hero-photo"><img src="{{ site.photo }}" alt="Portrait of {{ site.name }}"></div>
+  </div>
+  {% if site.home_banner %}
+  <figure class="hero-figure container">
+    <img src="{{ site.home_banner }}" alt="Figure from recent work">
+    {% if site.home_banner_caption %}<figcaption>{{ site.home_banner_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+</section>
+
+<section class="section about">
+  <div class="container narrow">
+    {% for para in site.bio %}<p class="lede">{{ safe(para) }}</p>{% endfor %}
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <p class="eyebrow">Research</p>
+    <h2>What I work on</h2>
+    <div class="cards">
+      {% for t in themes %}
+      <a class="card theme-card" href="{{ t.slug }}.html">
+        <div class="card-img{% if not t.banner %} placeholder ph-{{ loop.index0 }}{% endif %}">{% if t.banner %}<img src="{{ t.banner }}" alt=""{% if t.card_position %} style="object-position: {{ t.card_position }}"{% endif %}>{% endif %}</div>
+        <div class="card-body">
+          <h3>{{ t.title }}</h3>
+          <p>{{ t.summary }}</p>
+          <span class="more">Read more {{ icon('arrow') }}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ featured_banner() }}
+
+<section class="section">
+  <div class="container two-col">
+    <div>
+      <div class="section-head"><h2>New publications</h2><a class="more" href="publications.html">All publications {{ icon('arrow') }}</a></div>
+      <ul class="pub-list compact">{% for p in new_pubs %}{{ pub_item(p) }}{% endfor %}</ul>
+    </div>
+    <div>
+      <div class="section-head"><h2>Recent media</h2><a class="more" href="media.html">All media {{ icon('arrow') }}</a></div>
+      <ul class="media-list">{% for m in recent_media %}{{ media_item(m) }}{% endfor %}</ul>
+    </div>
+  </div>
+</section>
+{% endblock %}

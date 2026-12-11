@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}People · {{ site.name }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow">Team</p>
+    <h1>People</h1>
+    <p>I am lucky to work with a group of talented early-career researchers.</p>
+  </div>
+</section>
+<section class="section tight">
+  <div class="container">
+    <div class="people">
+      {% for p in people.current %}
+      <article class="person">
+        <div class="avatar">{% if p.photo %}<img src="{{ p.photo }}" alt="Photo of {{ p.name }}">{% else %}<span>{{ p.name|initials }}</span>{% endif %}</div>
+        <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+        <p class="role">{{ p.role }}</p>
+        <p>{{ p.bio }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% if people.past %}
+<section class="section alt">
+  <div class="container">
+    <h2>Past students</h2>
+    <ul class="alumni">
+      {% for p in people.past %}
+      <li><strong>{{ p.name }}</strong> <span class="role">{{ p.role }}</span><p>{{ p.bio }}{% if p.now %} <span class="now">({{ p.now }})</span>{% endif %}</p></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,37 @@
+# ---------------------------------------------------------------
+# Site-wide settings and home-page text
+# ---------------------------------------------------------------
+name: Maximilian Kotz
+short_name: Max Kotz
+tagline: Climate extremes, their impacts, attribution and prediction
+# Your name as it appears in author lists. It is bolded in publication lists.
+highlight_author: Kotz, M.
+photo: img/profile.jpg
+position: Marie Curie Postdoctoral Fellow
+institution: Barcelona Supercomputing Center
+institution_url: https://www.bsc.es/
+# Optional home-page banner (a figure from recent work). Leave blank for none.
+home_banner: img/banners/extremes.jpg
+home_banner_caption: ""
+
+hero_lead: >-
+  I am an interdisciplinary Earth system scientist working on climate
+  extremes, their impacts, attribution and prediction.
+bio:
+  - >-
+    I use climate science and statistical impact modelling to understand
+    the consequences of climate change for people and nature. My work
+    frequently involves collaborations across disciplines and with teams
+    from across the world.
+  - >-
+    I am currently a Marie Curie Postdoctoral Fellow at the
+    <a href="https://www.bsc.es/">Barcelona Supercomputing Center</a>.
+
+links:
+  - {label: Google Scholar, icon: scholar, url: "https://scholar.google.es/citations?user=6ONzkH8AAAAJ&hl=en&oi=ao"}
+  - {label: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/dr-maximilian-kotz-0b850960/"}
+  - {label: maximilian.kotz@bsc.es, icon: email, url: "mailto:maximilian.kotz@bsc.es"}
+
+# How many items to show under "New publications" / "Recent media" on the home page
+home_n_publications: 4
+home_n_media: 4

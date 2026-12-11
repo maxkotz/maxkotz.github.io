@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------
+# Research themes: one page each. 'slug' becomes the file name
+# (e.g. climate-extremes.html) and is the tag used in
+# publications.yaml / media.yaml to attach items to a theme.
+# banner: figure under static/, shown whole below the page title
+#   (leave blank for a placeholder). banner_caption: optional caption.
+# card_position: which part of the figure the home-page card crops to
+#   (CSS object-position, e.g. 'center 20%').
+# ---------------------------------------------------------------
+- slug: climate-extremes
+  title: Climate Extremes & Attribution
+  nav: Extremes & Attribution
+  summary: Detecting and attributing changes in climate extremes to human influence.
+  banner: img/banners/extremes.jpg
+  banner_caption: ""
+  card_position: center 20%
+  intro:
+    - >-
+      I use a combination of climate models and statistics to understand
+      changes in climate extremes, and in particular to attribute them to
+      human influence on the climate system. Key questions include the
+      separation of forced changes from internal variability.
+  collaborators: []
+
+- slug: economic-impacts
+  title: Economic Impacts
+  nav: Economic Impacts
+  summary: Past and future impacts of climate change on output, food and inflation.
+  banner: img/banners/economic.jpg
+  banner_caption: "Recent food price spikes following climate extremes around the world (Kotz et al., 2025, Environmental Research Letters)."
+  card_position: center 45%
+  intro:
+    - >-
+      I use a combination of statistical econometrics and climate modelling
+      to understand past and future impacts of climate change on the
+      economy. Key areas are impacts on macroeconomic output, the food
+      sector and inflation.
+  collaborators:
+    - {name: Potsdam Institute for Climate Impact Research, url: "https://www.pik-potsdam.de/"}
+    - {name: European Central Bank, url: "https://www.ecb.europa.eu/"}
+
+- slug: nature-impacts
+  title: Nature Impacts
+  nav: Nature Impacts
+  summary: Climate impacts on biodiversity, from terrestrial birds to tropical coral reefs.
+  banner: img/banners/nature.jpg
+  banner_caption: "Global coral bleaching observations and their relationship with heat stress (Kotz et al., 2026, bioRxiv preprint)."
+  card_position: center 12%
+  intro:
+    - >-
+      I use a combination of statistical and climate modelling to understand
+      past and future impacts of climate change on biodiversity. Key areas
+      of interest are terrestrial birds and tropical coral reefs.
+  collaborators:
+    - {name: "Centre for Biodiversity and Conservation Science, University of Queensland", url: "https://cbcs.centre.uq.edu.au/"}
+    - {name: Climate Risk Lab, url: "https://www.climaterisklab.com/"}

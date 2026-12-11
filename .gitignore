@@ -1,0 +1,10 @@
+_site/
+__pycache__/
+.~lock.*
+# Source material kept locally, not published
+/*.odt
+/*.jpeg
+/*.jpg
+/*.png
+/*.avif
+/*.webp

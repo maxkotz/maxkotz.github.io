@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, pub_item %}
+{% block title %}Publications · {{ site.name }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div class="container narrow">
+    <p class="eyebrow">Research output</p>
+    <h1>Publications</h1>
+    <p>For a complete and up-to-date list see <a href="{{ (site.links|selectattr('icon','equalto','scholar')|first).url }}">Google Scholar</a>.</p>
+    <div class="filters" role="group" aria-label="Filter by theme">
+      <button class="filter active" data-filter="all">All</button>
+      {% for t in themes %}<button class="filter" data-filter="{{ t.slug }}">{{ t.nav }}</button>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section tight">
+  <div class="container narrow">
+    <ul class="pub-list" id="pubs">{% for p in pubs %}{{ pub_item(p, show_themes=true) }}{% endfor %}</ul>
+    <p class="empty" id="pubs-empty" hidden>No publications in this theme yet.</p>
+  </div>
+</section>
+{% endblock %}

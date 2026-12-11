@@ -1,0 +1,32 @@
+# ---------------------------------------------------------------
+# Team. photo: path under static/ (e.g. img/people/chaohui-li.jpg).
+# Leave photo blank to show initials as a placeholder.
+# Optional: url (personal page), now (where they are now).
+# ---------------------------------------------------------------
+current:
+  - name: Chaohui Li
+    role: Postdoctoral Researcher
+    photo: img/people/chaohui-li.jpg
+    bio: Leading the modelling of climate impacts on the food system.
+  - name: Clemens Giesen
+    role: Visiting PhD Student (former Masters student)
+    photo: img/people/clemens-giesen.jpg
+    bio: Leading assessments of the impacts of tipping points on biodiversity in the Amazon.
+  - name: Maria Zioga
+    role: PhD Student
+    photo: img/people/maria-zioga.jpg
+    bio: Working on climate change mitigation pathways and the impacts of climate change.
+
+past:
+  - name: Robert Carr
+    role: Masters student
+    bio: Impacts of climate change on water collection.
+    now: now a PhD student
+  - name: Claus Saringhausen
+    role: Masters student
+    bio: Biodiversity impacts of climate change.
+    now: now a PhD student
+  - name: Noah Kogel
+    role: Masters student
+    bio: Impacts of climate change on innovation.
+    now: now a PhD student

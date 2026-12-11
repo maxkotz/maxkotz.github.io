@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "_macros.html" import icon, pub_item, media_item %}
+{% block title %}{{ theme.title }} · {{ site.name }}{% endblock %}
+{% block description %}{{ theme.summary }}{% endblock %}
+{% block content %}
+{% set idx = themes.index(theme) %}
+<section class="theme-head">
+  <div class="container">
+    <p class="eyebrow light">Research</p>
+    <h1>{{ theme.title }}</h1>
+    <p class="theme-summary">{{ theme.summary }}</p>
+  </div>
+</section>
+{% if theme.banner %}
+<figure class="theme-figure container">
+  <img src="{{ theme.banner }}" alt="Figure: {{ theme.banner_caption or theme.title }}">
+  {% if theme.banner_caption %}<figcaption>{{ theme.banner_caption }}</figcaption>{% endif %}
+</figure>
+{% else %}
+<div class="theme-figure container"><div class="placeholder ph-{{ idx }} figure-ph"></div></div>
+{% endif %}
+
+<section class="section">
+  <div class="container narrow">
+    {% for para in theme.intro %}<p class="lede">{{ safe(para) }}</p>{% endfor %}
+    {% if theme.collaborators %}
+    <div class="collabs">
+      <p class="eyebrow">Key collaborators</p>
+      <ul class="chips">{% for c in theme.collaborators %}<li>{% if c.url %}<a href="{{ c.url }}">{{ c.name }}</a>{% else %}<span>{{ c.name }}</span>{% endif %}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container narrow">
+    <h2>Publications</h2>
+    {% if pubs %}<ul class="pub-list">{% for p in pubs %}{{ pub_item(p) }}{% endfor %}</ul>
+    {% else %}<p class="empty">Publications coming soon.</p>{% endif %}
+  </div>
+</section>
+
+{% if outreach %}
+<section class="section">
+  <div class="container narrow">
+    <h2>Outreach</h2>
+    <ul class="media-list">{% for m in outreach %}{{ media_item(m) }}{% endfor %}</ul>
+  </div>
+</section>
+{% endif %}
+
+<nav class="container theme-nav" aria-label="Other research themes">
+  {% for t in themes if t.slug != theme.slug %}<a class="card mini" href="{{ t.slug }}.html"><span class="eyebrow">Research</span><span>{{ t.title }}</span>{{ icon('arrow') }}</a>{% endfor %}
+</nav>
+{% endblock %}
