@@ -63,7 +63,7 @@ items:
       label: Watch on ubs.com
       # Optional still shown on the card: an image under static/ (e.g.
       # img/videos/ubs-climate.jpg) or a full URL. Falls back to the plain card.
-      poster: ""
+      poster: img/videos/ubs-climate.jpg
     themes: [economic-impacts]
   - date: 2025-08-26
     outlet: The Guardian

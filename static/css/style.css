@@ -160,6 +160,8 @@ svg { width: 1.05em; height: 1.05em; flex: none; }
 .video-frame.ext img + .ext-outlet, .video-frame.ext img ~ .ext-label { z-index: 1; text-shadow: 0 1px 8px rgba(0,0,0,.6); }
 .ext-outlet { z-index: 1; position: absolute; left: 24px; top: 20px; font: 600 .78rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: #ffb59f; }
 .ext-label { z-index: 1; position: absolute; left: 0; right: 0; bottom: 26px; text-align: center; color: #d6e2ec; font: 500 .95rem var(--sans); }
+.video-frame.has-poster .ext-outlet { display: none; }
+.video-frame.has-poster .ext-label { left: 50%; right: auto; bottom: 20px; transform: translateX(-50%); background: rgba(11,42,60,.85); color: #fff; padding: 6px 14px; border-radius: 999px; font-size: .88rem; text-shadow: none; white-space: nowrap; }
 .video-card figcaption { padding-top: 14px; }
 
 /* ---------- Theme pages ---------- */
