@@ -136,6 +136,7 @@ svg { width: 1.05em; height: 1.05em; flex: none; }
 .pub-authors { color: var(--ink-soft); font-size: .93rem; }
 .pub-authors strong { color: var(--ink); }
 .pub-venue { font-size: .93rem; color: var(--muted); }
+.pub-related { margin-top: 4px; font-size: .9rem; color: var(--muted); }
 .pub-comment { margin-top: 6px; font-size: .9rem; font-style: italic; color: var(--ink-soft); border-left: 3px solid var(--accent); padding-left: 10px; }
 .pub-tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
 .tag { font-size: .75rem; text-decoration: none; color: var(--accent-2); background: #eaf3f8; padding: 3px 9px; border-radius: 999px; }
@@ -187,7 +188,7 @@ svg { width: 1.05em; height: 1.05em; flex: none; }
 .figure-ph { height: 320px; padding: 0; }
 .theme-figure figcaption { font-size: .88rem; color: var(--muted); margin-top: 12px; max-width: 820px; }
 .badge-retracted { color: #a50f15; background: #fdecea; border-color: #f5c2bd; }
-.badge-preprint, .badge-early-online { color: var(--accent-2); background: #eaf3f8; border-color: #cfe3ee; }
+.badge-preprint, .badge-early-online, .badge-report { color: var(--accent-2); background: #eaf3f8; border-color: #cfe3ee; }
 
 /* ---------- Page headers, filters ---------- */
 .page-head { padding: 72px 0 32px; }

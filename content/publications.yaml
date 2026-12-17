@@ -12,21 +12,25 @@
 #   note      badge, e.g. Preprint                 (optional)
 #   links     extra links: list of {label, url}    (optional)
 #   comment   short remark shown under the entry   (optional)
+#   preprint  underlying preprint, cited on a line below the entry,
+#             e.g. for a report: {title, journal, doi or url}  (optional)
 #   themes    climate-extremes, economic-impacts, nature-impacts
 #   featured  true -> shown under "New publications" on the home
 #             page (if none are featured, the newest are shown)
 # ---------------------------------------------------------------
 
-- title: Skilful global forecasts of coral bleaching and its human-driven component
+- title: Climate change drives mass coral bleaching during the 2026/2027 super El Niño
   authors: Kotz, M., Schwarz Meyer, A., Pande, P., Delgado-Torres, C., Donat, M., Trisos, C.
-  journal: Zenodo
+  journal: Climate Risk Lab, University of Cape Town
   year: 2026
-  date: 2026-12-16
+  date: 2026-12-17
+  url: https://www.climaterisklab.com/reports/coral-bleaching-forecast-2026-27
   doi: 10.5281/zenodo.25065648
-  note: Preprint
-  links:
-  - label: 'Report: Coral Bleaching Forecast 2026–27'
-    url: https://www.climaterisklab.com/reports/coral-bleaching-forecast-2026-27
+  note: Report
+  preprint:
+    title: Skilful global forecasts of coral bleaching and its human-driven component
+    journal: Zenodo
+    doi: 10.5281/zenodo.25065648
   themes:
   - nature-impacts
 

@@ -24,6 +24,10 @@
       {%- if p.doi %} · <a href="https://doi.org/{{ p.doi }}">doi</a>{% endif -%}
       {%- for l in p.links|default([]) %} · <a href="{{ l.url }}">{{ l.label }}</a>{% endfor -%}
     </div>
+    {%- if p.preprint %}
+    {%- set pp = p.preprint %}
+    <div class="pub-related">Preprint: <a href="{{ pp.url or 'https://doi.org/' ~ pp.doi }}">{{ pp.title }}</a>{% if pp.journal %}. <em>{{ pp.journal }}</em>{% endif %}</div>
+    {%- endif %}
     {%- if p.comment %}
     <div class="pub-comment">{{ p.comment }}</div>
     {%- endif %}
