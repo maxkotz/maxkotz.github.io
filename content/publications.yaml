@@ -17,6 +17,19 @@
 #             page (if none are featured, the newest are shown)
 # ---------------------------------------------------------------
 
+- title: Skilful global forecasts of coral bleaching and its human-driven component
+  authors: Kotz, M., Schwarz Meyer, A., Pande, P., Delgado-Torres, C., Donat, M., Trisos, C.
+  journal: Zenodo
+  year: 2026
+  date: 2026-12-16
+  doi: 10.5281/zenodo.25065648
+  note: Preprint
+  links:
+  - label: 'Report: Coral Bleaching Forecast 2026–27'
+    url: https://www.climaterisklab.com/reports/coral-bleaching-forecast-2026-27
+  themes:
+  - nature-impacts
+
 - title: European summer weather extremes lowered economic output and raised food prices
   authors: Usman, S., González-Torres Fernández, G., Kotz, M., Kuik, F., Lis, E., Nickel, C., Parker, M., Vallat, M.
   journal: Communications Earth & Environment
