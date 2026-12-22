@@ -35,6 +35,12 @@ featured_in:
 #               poster: <image>           -> optional still for a 'link' card
 items:
   - date: 2026-12-17
+    outlet: Le Monde
+    title: "Scientists warn of pending global bleaching event"
+    url: "https://www.lemonde.fr/en/environment/article/2026/12/17/scientists-warn-of-pending-global-bleaching-event_6805834_114.html"
+    type: article
+    themes: [nature-impacts]
+  - date: 2026-12-17
     outlet: The Guardian
     title: "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event"
     url: "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event"
